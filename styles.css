@@ -1,0 +1,64 @@
+/* Shared styles for all four pages */
+* { box-sizing: border-box; }
+body { margin: 0; color: #202c38; background: #f5f7fa; font: 16px/1.6 Arial, sans-serif; }
+.site-header { background: #13354c; color: white; }
+.header-inner, main, .footer-inner { width: min(1080px, 100% - 40px); margin: auto; }
+.header-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 20px 0; flex-wrap: wrap; }
+.brand { color: white; text-decoration: none; font-size: 22px; font-weight: bold; }
+.brand span { color: #b8d7e8; }
+nav ul { display: flex; flex-wrap: wrap; gap: 10px 20px; padding: 0; margin: 0; list-style: none; }
+nav a { color: white; text-decoration: none; padding: 4px 0; }
+nav a:hover, nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: 5px; }
+nav a[aria-current="page"] { font-weight: bold; }
+main { padding: 35px 0 50px; min-height: 70vh; }
+h1, h2, h3 { line-height: 1.25; color: #13354c; }
+h1 { font-size: clamp(30px, 4vw, 42px); margin: 0 0 24px; }
+h2 { font-size: 25px; margin: 0 0 14px; }
+h3 { font-size: 20px; margin: 0 0 10px; }
+p { margin: 0 0 16px; }
+section { margin-bottom: 32px; }
+.intro { font-size: 19px; max-width: 780px; }
+.hero { display: grid; grid-template-columns: 1.2fr 1fr; gap: 32px; align-items: center; }
+.hero img { display: block; width: 100%; height: auto; max-height: 370px; aspect-ratio: 4/3; object-fit: cover; border-radius: 8px; }
+.card-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 16px; }
+.services { grid-template-columns: repeat(2, minmax(0,1fr)); }
+.card, .panel { background: white; border: 1px solid #d3dde4; border-radius: 8px; padding: 22px; }
+.card p:last-child { margin-bottom: 0; }
+.price { font-size: 25px; color: #12604e; font-weight: bold; }
+.detail { font-size: 15px; color: #4c5965; }
+.button, button { display: inline-block; background: #12604e; color: white; border: 0; border-radius: 5px; padding: 11px 17px; font: inherit; font-weight: bold; text-decoration: none; cursor: pointer; }
+.button:hover, button:hover { background: #0c493b; }
+.secondary-link { display: inline-block; padding: 10px 12px; color: #13354c; }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid #df7b00; outline-offset: 3px; }
+.skip-link { position: absolute; top: 0; left: 10px; transform: translateY(-120%); background: white; padding: 10px; color: #13354c; z-index: 5; }
+.skip-link:focus { transform: none; }
+label { display: block; font-weight: bold; margin-bottom: 5px; }
+input, select, textarea { width: 100%; min-width: 0; border: 1px solid #778b9c; border-radius: 5px; font: inherit; background: white; color: #202c38; padding: 10px; }
+textarea { resize: vertical; }
+.filter { max-width: 420px; margin-bottom: 18px; }
+.filter p { margin-top: 10px; }
+.estimator { display: grid; grid-template-columns: 2fr 1fr auto; gap: 12px; align-items: end; }
+.result { background: #e6f2ec; border-left: 4px solid #12604e; padding: 12px; margin: 16px 0 0; overflow-wrap: anywhere; }
+.values { padding-left: 24px; }
+.values li { margin-bottom: 8px; }
+table { width: 100%; max-width: 680px; border-collapse: collapse; background: white; }
+caption { text-align: left; margin-bottom: 8px; font-weight: bold; }
+th, td { border: 1px solid #cad5dd; text-align: left; padding: 11px; }
+thead { background: #e3edf3; }
+fieldset { border: 0; padding: 0; margin: 0; max-width: 620px; min-width: 0; }
+legend { font-weight: bold; margin-bottom: 14px; padding: 0; }
+fieldset input, fieldset select, fieldset textarea { display: block; margin-bottom: 16px; }
+footer { background: #e1ebf0; padding: 22px 0; color: #344653; }
+footer p { margin: 5px 0 0; font-size: 14px; }
+[hidden] { display: none !important; }
+@media (max-width: 720px) {
+  .header-inner { flex-direction: column; align-items: flex-start; gap: 12px; }
+  .header-inner, main, .footer-inner { width: calc(100% - 32px); }
+  .hero, .card-grid, .estimator { grid-template-columns: 1fr; }
+  main { padding-top: 25px; }
+  .hero { gap: 20px; }
+  .hero img { max-height: 280px; }
+  .card, .panel { padding: 17px; }
+  nav ul { gap: 8px 14px; }
+  .estimator button { justify-self: start; }
+}

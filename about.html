@@ -3,35 +3,53 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>TODO: About | Your business</title>
+  <title>About | Brooklyn Auto Detail</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a href="#main-content">Skip to main content</a>
-  <header>
-    <p>TODO: Your fictional business name</p>
-    <h1>TODO: A meaningful about page heading</h1>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">Brooklyn <span>Auto Detail</span></a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Services</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
-  <!-- TODO: Replace each # below with the correct relative HTML filename. -->
-  <nav aria-label="Main navigation">
-    <ul>
-      <li><a href="#">Home</a></li>
-      <li><a href="#">Products</a></li>
-      <li><a href="#">About</a></li>
-      <li><a href="#">Contact</a></li>
-    </ul>
-  </nav>
-  <main id="main-content">
-    <!-- TODO: Add two original paragraphs about the business and audience,
-         a list of at least 3 values or benefits, and one relevant external link. -->
-    <section>
-      <h2>TODO: Business story</h2>
-      <p>TODO: First paragraph.</p>
-      <p>TODO: Second paragraph.</p>
+  <main id="main-content" tabindex="-1">
+    <h1>About Brooklyn Auto Detail</h1>
+    <section class="hero">
+      <div>
+        <h2>Our story</h2>
+        <p>Brooklyn Auto Detail is a fictional business created to help local drivers take better care of their cars. The idea started with a simple problem: keeping a car clean can take a lot of time when people are busy with work, school and family.</p>
+        <p>Our goal is to make it easier for drivers to compare cleaning packages without complicated service descriptions or confusing prices.</p>
+      </div>
+      <img src="assets/car-interior.jpg" alt="Clean dark leather car seats and center console with a microfiber cloth" width="887" height="887">
+    </section>
+    <section class="panel">
+      <h2>What matters to us</h2>
+      <ul class="values">
+        <li><strong>Clarity:</strong> explain what every package includes and show sample prices.</li>
+        <li><strong>Convenience:</strong> offer both quick and more complete cleaning options.</li>
+        <li><strong>Care:</strong> focus on the small details that help a car look and feel clean.</li>
+      </ul>
+      <a class="button" href="products.html">Compare our packages</a>
     </section>
     <section>
-      <h2>TODO: Values or benefits</h2>
+      <h2>Who this site is for</h2>
+      <p>People who drive in and around Brooklyn and want to compare affordable ways to maintain their cars. The business is fictional and this website is only a class project.</p>
     </section>
   </main>
-  <footer><p>Fictional student demonstration. No orders or messages are processed.</p></footer>
+  <footer>
+    <div class="footer-inner">
+      <strong>Brooklyn Auto Detail</strong>
+      <p>Fictional student demonstration. No real orders, bookings or messages are processed.</p>
+    </div>
+  </footer>
 </body>
 </html>

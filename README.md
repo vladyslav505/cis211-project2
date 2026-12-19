@@ -1,31 +1,26 @@
-# Project #2 — Replace with your fictional business name
+# Brooklyn Auto Detail – CIS 211 Project 2
 
-This repository contains a fictional student demonstration, not an operating business.
-
-## Purpose and audience
-TODO: Explain the business and the people the site is designed to help.
+This is a fictional student website for busy Brooklyn drivers who want to compare car cleaning services.
 
 ## Pages
-- `index.html`: TODO
-- `products.html`: TODO
-- `about.html`: TODO
-- `contact.html`: TODO
+
+- Home: introduces the business and its services.
+- Services: lists four sample packages and includes two JavaScript features.
+- About: describes the business idea and values.
+- Contact: presents fictional hours and a local-only demo form.
 
 ## Live site
-TODO: Add your GitHub Pages site address after publishing.
 
-## Assets and credits
-The two SVG illustrations and `assets/form-demo.js` were supplied with the course materials.
-TODO: Identify any additional permitted sources you actually use.
+[GitHub Pages address](https://vladyslav505.github.io/cis211-project2/) (requires GitHub Pages deployment).
 
-## Demo form limitation
-The form uses a supplied helper to prevent submission. It validates locally, but does
-not send a message or store the entered values. Use fictional test data only.
+## How to use
 
-Do not put student IDs, home addresses, real customer details, passwords, or private
-assignment reports in this public repository.
+Open index.html in a browser, or visit the published website. No installation or account is required. On Services, select a service category to filter the packages. The price calculator multiplies a selected package price by a whole number of cars (1–10).
 
-## Development phases
-Start with HTML in this repository; add styles.css and two student-written features
-in script.js during later lessons. The HTML workshop is ungraded support, not a
-separate site or submission. The final Project #2 guide controls requirements.
+## Materials
+
+The contact demo safety helper was provided by the course and is retained unchanged. The HTML structure is based on the course starter files. See assets/CREDITS.txt for asset information.
+
+## Limitations
+
+The business, hours, prices and estimate are fictional. The form is a demonstration: it validates information in the browser but does not send messages, create bookings or store entered data. No checkout, payment or database is included.

@@ -1,3 +1,11 @@
-muffins.svg and storefront.svg are original vector illustrations prepared for this teaching package.
-You may use and adapt them in CIS 211 coursework. They depict fictional examples, not real businesses.
-form-demo.js is supplied instructional support code; preserve it unchanged for the Project #2 HTML phase.
+CIS 211 Project 2 — Brooklyn Auto Detail
+
+form-demo.js
+Source: CIS 211 Project 2 starter ZIP, supplied by the instructor.
+Permission: course-provided material for use in this project.
+Use: Contact page. Retained unchanged.
+
+car-wash.jpg and car-interior.jpg
+Source: original AI-generated illustrations created using ChatGPT for the fictional project.
+Permission: generated for this educational demonstration; no actual business or endorsement is depicted.
+Use: Home and About pages, respectively.

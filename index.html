@@ -3,35 +3,58 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>TODO: Home | Your business</title>
+  <title>Home | Brooklyn Auto Detail</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a href="#main-content">Skip to main content</a>
-  <header>
-    <p>TODO: Your fictional business name</p>
-    <h1>TODO: A meaningful home page heading</h1>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">Brooklyn <span>Auto Detail</span></a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="products.html">Services</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
-  <!-- TODO: Replace each # below with the correct relative HTML filename. -->
-  <nav aria-label="Main navigation">
-    <ul>
-      <li><a href="#">Home</a></li>
-      <li><a href="#">Products</a></li>
-      <li><a href="#">About</a></li>
-      <li><a href="#">Contact</a></li>
-    </ul>
-  </nav>
-  <main id="main-content">
-    <!-- TODO: Add an introduction, useful highlights and links to Products/Contact,
-         and a supplied image with meaningful alt text and a caption.
-         Use at least two sections with descriptive h2 headings. -->
-    <section>
-      <h2>TODO: Introduction heading</h2>
-      <p>TODO: Write your own introduction.</p>
+  <main id="main-content" tabindex="-1">
+    <h1>A cleaner car for every day</h1>
+    <section class="hero">
+      <div>
+        <p class="intro">Brooklyn Auto Detail is a fictional neighborhood car cleaning business for busy drivers who want simple service options at clear prices.</p>
+        <p>From a quick exterior wash to a full interior and exterior clean, find a package that fits your vehicle and your schedule.</p>
+        <a class="button" href="products.html">Explore services</a>
+        <a class="secondary-link" href="contact.html">See hours and contact</a>
+      </div>
+      <img src="assets/car-wash.jpg" alt="A gray sedan being washed by hand with soap at an auto detailing garage" width="887" height="887">
     </section>
-    <section>
-      <h2>TODO: Useful business highlights</h2>
+    <section aria-labelledby="highlights">
+      <h2 id="highlights">Why choose us?</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Clear sample prices</h3>
+          <p>Compare four packages and understand what each one includes before choosing.</p>
+        </article>
+        <article class="card">
+          <h3>Everyday car care</h3>
+          <p>Choose a basic wash, a cabin clean or a more complete detail depending on your needs.</p>
+        </article>
+        <article class="card">
+          <h3>Easy to explore</h3>
+          <p>Use our service filter and sample estimate to plan a visit without making a real booking.</p>
+        </article>
+      </div>
     </section>
   </main>
-  <footer><p>Fictional student demonstration. No orders or messages are processed.</p></footer>
+  <footer>
+    <div class="footer-inner">
+      <strong>Brooklyn Auto Detail</strong>
+      <p>Fictional student demonstration. No real orders, bookings or messages are processed.</p>
+    </div>
+  </footer>
 </body>
 </html>
